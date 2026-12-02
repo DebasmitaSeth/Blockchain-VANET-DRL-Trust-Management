@@ -1,0 +1,6 @@
+One research detail: these are currently synthetic event reports.. 
+We're not yet checking whether an accident or road hazard actually exists.
+The default message labels are therefore only placeholders for the initial legitimate-message prototype;
+we will need an explicit event ground-truth model before conducting meaningful false-information experiments.
+
+Dynamic trust management has been added in the trust/ package. See TRUST_MANAGEMENT.md for its design, usage, assumptions, and current integration boundaries.
